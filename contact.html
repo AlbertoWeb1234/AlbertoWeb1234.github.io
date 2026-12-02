@@ -1,56 +1,41 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
+  <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact | LaLiga EA Sports</title>
+    <title>Contact Form</title>
     <link rel="stylesheet" href="styles.css">
-</head>
-
-<body>
-    <nav>
-        <div class="menu-links">
-            <a href="index.html#History of LaLiga">History</a>
-            <a href="index.html#Teams">Teams</a>
-            <a href="index.html#Players">Players</a>
-            <a href="index.html#Managers">Managers</a>
-        </div>
-
-        <div class="menu-actions">
-            <a href="contact.html" aria-current="page">✉️ Contact</a>
-        </div>
-    </nav>
-
+  </head>
+  <body>
+    <h1>Contact form</h1>
+    <nav><a href="index-v3.html">← Back to home</a></nav>
     <main>
-        <section class="contacto-box">
-            <h2>Contact</h2>
-            <p>Have a question or suggestion about LaLiga? Send a message here.</p>
+      <section>
+        <h2>Write to us</h2>
+        <p> Send us a message about the website.</p>
 
-            <form action="#" method="post" class="formulario-contacto">
-                <div class="campo">
-                    <label for="nombre">Name</label>
-                    <input type="text" id="nombre" name="nombre" required placeholder="Your name">
-                </div>
+        <form>
+          <p>
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" required>
+          </p>
 
-                <div class="campo">
-                    <label for="email">Email</label>
-                    <input type="email" id="email" name="email" required placeholder="you@example.com">
-                </div>
+          <p>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required>
+          </p>
 
-                <div class="campo">
-                    <label for="mensaje">Message</label>
-                    <textarea id="mensaje" name="mensaje" rows="5" required placeholder="Write your message..."></textarea>
-                </div>
+          <p>
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" rows="6" cols="40" required></textarea>
+          </p>
 
-                <button type="submit" class="btn-enviar">Send message</button>
-            </form>
-        </section>
+          <button type="submit">Send</button>
+        </form>
+      </section>
     </main>
-
     <footer>
-        <p>LaLiga Española Fan Page</p>
+      <p>© 2026 LaLiga</p>
     </footer>
-</body>
-
+  </body>
 </html>
